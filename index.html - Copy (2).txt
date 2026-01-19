@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8">
+  <title>අපි ගැන - විශ්වකෝෂය</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="විශ්වකෝෂය YouTube නාලිකාවේ අරමුණු, කණ්ඩායම සහ අභියෝග පිළිබඳ විස්තර">
+  <style>
+    :root{
+      --bg:#0b0c10;
+      --card:#1f2833;
+      --accent:#66fcf1;
+      --text:#c5c6c7;
+      --heading:#ffffff;
+    }
+    *{box-sizing:border-box;margin:0;padding:0;font-family:"Noto Sans Sinhala",sans-serif}
+    body{background:var(--bg);color:var(--text);line-height:1.7}
+    header{
+      position:fixed;top:0;left:0;width:100%;background:rgba(11,12,16,.85);backdrop-filter:blur(8px);
+      display:flex;align-items:center;justify-content:space-between;padding:1rem 2rem;z-index:999;
+    }
+    header h1{font-size:1.5rem;color:var(--accent)}
+    nav a{color:var(--heading);margin-left:1.2rem;text-decoration:none;transition:.3s}
+    nav a:hover{color:var(--accent)}
+    main{max-width:800px;margin:0 auto;padding:6rem 1.5rem 3rem}
+    h1,h2,h3{color:var(--heading);margin-bottom:1rem}
+    .profile-card{background:var(--card);border-radius:16px;padding:2rem;margin:2rem 0;box-shadow:0 4px 18px rgba(0,0,0,.5)}
+    .profile-card img{width:120px;height:120px;border-radius:50%;object-fit:cover;margin-bottom:1rem}
+    footer{text-align:center;padding:2rem 1rem;font-size:.9rem;color:var(--text)}
+    @media(max-width:600px){
+      header{padding:1rem}
+      nav a{margin-left:.8rem;font-size:.9rem}
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>විශ්වකෝෂය</h1>
+  <nav>
+    <a href="index.html">මුල් පිටුව</a>
+    <a href="about.html">අපි ගැන</a>
+    <a href="contact.html">සම්බන්ධ වන්න</a>
+  </nav>
+</header>
+
+<main>
+  <h1>අපි ගැන</h1>
+  <p>විශ්වකෝෂය යනු විශ්වය, විද්‍යාව, මිනිස් හැඟීම් සහ අභිරහස් පිළිබඳ සිංහලෙන් උගන්වන YouTube නාලිකාවකි. අපගේ අරමුණ වන්නේ සරල භාෂාවෙන්, විශ්වාසදායක තොරතුරු ඔබට ලබා දීමයි.</p>
+
+  <div class="profile-card">
+    <img src="https://source.unsplash.com/300x300/?portrait,man" alt="නිර්මාතෘ">
+    <h2>සංජීව මෙන්ඩිස්</h2>
+    <p>නිර්මාතෆ් / தொகுப்பායක</p>
+    <p>අභ්‍යවකාශ භෞතික විද්‍යා උපාධිධාරියෙකු වන සංජීව, 2020 සිට YouTube නාලිකාව පවත්වාගෙන යයි. ඔහුගේ අරමුණ වන්නේ විද්‍යාව සමාජගත කිරීමයි.</p>
+  </div>
+
+  <h2>අපගේ අරමුණු</h2>
+  <ul style="margin-left:1.5rem">
+    <li>විශ්වය පිළිබඳ නිවැරදි තොරතුරු සිංහලෙන් ලබා දීම</li>
+    <li>විද්‍යාත්මක සිතිවිලි රටාවක් වර්ධනය කිරීම</li>
+    <li>නව පරපුරකට දැනුම බෙදා හැරීම</li>
+  </ul>
+
+  <h2>අපට එරෙහිව ඇති අභියෝග</h2>
+  <p>සිංහල භාෂාවෙන් විද්‍යාත්මක වචන සොයා ගැනීම, තොරතුරු සරලව පැහැදිලි කිරීම සහ නවතම පර්යේෂණ යාවත්කාලීන කිරීම අපට ඇති ප්‍රධාන අභියෝග වේ. ඒත් ඔබේ ආදරය සහ සහයෝගය නිසා අපි මේ ගමන තවදුරටත් යනවා.</p>
+</main>
+
+<footer>
+  © 2024 විශ්වකෝෂය | <a href="privacy.html" style="color:var(--accent)">පෞද්ගලිකත්ව ප්‍රතිපත්තිය</a>
+</footer>
+</body>
+</html>

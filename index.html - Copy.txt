@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8">
+  <title>අභිරහස් ගැලැක්සි මධ්‍යය - විශ්වකෝෂය</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="සෑම ගැලැක්සියකම මධ්‍යයේ පවතින විශාල කළු රන්දු ගැන විශේෂ විමසුමක්">
+  <style>
+    :root{
+      --bg:#0b0c10;
+      --card:#1f2833;
+      --accent:#66fcf1;
+      --text:#c5c6c7;
+      --heading:#ffffff;
+    }
+    *{box-sizing:border-box;margin:0;padding:0;font-family:"Noto Sans Sinhala",sans-serif}
+    body{background:var(--bg);color:var(--text);line-height:1.7}
+    header{
+      position:fixed;top:0;left:0;width:100%;background:rgba(11,12,16,.85);backdrop-filter:blur(8px);
+      display:flex;align-items:center;justify-content:space-between;padding:1rem 2rem;z-index:999;
+    }
+    header h1{font-size:1.5rem;color:var(--accent)}
+    nav a{color:var(--heading);margin-left:1.2rem;text-decoration:none;transition:.3s}
+    nav a:hover{color:var(--accent)}
+    main{max-width:900px;margin:0 auto;padding:6rem 1.5rem 3rem}
+    h1,h2,h3{color:var(--heading);margin-bottom:1rem}
+    h1{font-size:2.2rem;line-height:1.3}
+    .video-wrapper{
+      position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;margin:2rem 0;
+      background:#000;
+    }
+    .video-wrapper iframe{position:absolute;top:0;left:0;width:100%;height:100%}
+    article p{margin-bottom:1.2rem;text-align:justify}
+    article img{width:100%;border-radius:10px;margin:1.5rem 0}
+    footer{text-align:center;padding:2rem 1rem;font-size:.9rem;color:var(--text)}
+    @media(max-width:600px){
+      header{padding:1rem}
+      nav a{margin-left:.8rem;font-size:.9rem}
+      main{padding-top:5rem}
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>විශ්වකෝෂය</h1>
+  <nav>
+    <a href="index.html">මුල් පිටුව</a>
+    <a href="about.html">අපි ගැන</a>
+    <a href="contact.html">සම්බන්ධ වන්න</a>
+  </nav>
+</header>
+
+<main>
+  <article>
+    <h1>අභිරහස් ගැලැක්සි මධ්‍යය</h1>
+    <div class="video-wrapper">
+      <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+    </div>
+
+    <p>ඔබ කිසිදා රාත්‍රි අහස බලා තිබේද? එහි දිලිසෙන තාරකා අතරින් ඔබට දකින්නට ලැබෙන්නේ එක්තරා අභිරහසක කුඩා කොටසක් පමණි. ඒ අභිරහස නම් ගැලැක්සි මධ්‍යයේ පවතින විශාල කළු රන්දු (Supermassive Black Holes) ය.</p>
+
+    <img src="https://source.unsplash.com/1200x600/?galaxy,stars" alt="ගැලැක්සි රාත්‍රි අහස">
+
+    <p>විද්‍යාඥයින්ගේ අදහස අනුව සෑම ගැලැක්සියකම මධ්‍යයේ මෙවැනි කළු රන්දුවක් පවතී. එය සූර්යයා මිලියන ගණනකට වඩා විශාල විය හැක. උදාහරණයක් ලෙස අපේ මිල්කි වේ ගැලැක්සියේ මධ්‍යයේ පවතින Sagittarius A* නම් කළු රන්දුව සූර්යයා මිලියන 4.3 ක් පමණ බරයි.</p>
+
+    <h2>කළු රන්දු කියන්නේ මොකක්ද?</h2>
+    <p>කළු රන්දුවක් යනු එකතුවී ඇති ද්‍රව්‍යය එතරම් ඝන වී ඇති ස්ථානයකි එහි ගුරුත්ව බලය එතරම් බලවත් වන අතර එය ආලෝකය පවා පලා යාමට නොහැරවේ. ඒ නිසාම අපට එය දැකිය නොහැක.</p>
+
+    <h2>අපේ ගැලැක්සියේ මධ්‍යයේ සිදුවන්නේ කුමක්ද?</h3>
+    <p>Event Horizon Telescope නම් උපකරණ ජාලය 2019 දී මෙවැනි කළු රන්දුවක පළමු ඡායාරූපය ලබා ගත්තේ M87 ගැලැක්සියේ මධ්‍යයේ පවතින එකකි. එය ඉතිහාසයේ පළමු වතාවට මිනිසාට කළු රන්දුවක සෙරිනිමාව දැක ගැනීමට හැකියාව ලැබීමයි.</p>
+
+    <img src="https://source.unsplash.com/1200x600/?telescope,night" alt="ටෙලස්කෝපය">
+
+    <p>අනාගතයේ දී විද්‍යාඥයින් Sagittarius A* ද ඡායාරූපගත කිරීමට උත්සාහ කරයි. එය සාර්ථක වුවහොත් අපේම ගැලැක්සියේ මධ්‍යයේ අභිරහස අපට වඩාත් හොඳින් තේරුම් ගත හැක.</p>
+
+    <p>ඔබට මේ විශය පිළිබඳ තවත් දැනගන්නට අවශ්‍යද? ඉහත වීඩියෝව නරඳන්න සහ අදහසක් comment කරන්න.</p>
+  </article>
+</main>
+
+<footer>
+  © 2024 විශ්වකෝෂය | <a href="privacy.html" style="color:var(--accent)">පෞද්ගලිකත්ව ප්‍රතිපත්තිය</a>
+</footer>
+</body>
+</html>

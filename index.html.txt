@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8">
+  <title>විශ්වකෝෂය - YouTube දැනුම් නාලිකාව</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="විශ්වය, විද්‍යාව, මිනිස් අභිරහස් ගැන සිංහලෙන් YouTube වීඩියෝ සහ ලිපි">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔭</text></svg>">
+  <style>
+    :root{
+      --bg:#0b0c10;
+      --card:#1f2833;
+      --accent:#66fcf1;
+      --text:#c5c6c7;
+      --heading:#ffffff;
+    }
+    *{box-sizing:border-box;margin:0;padding:0;font-family:"Noto Sans Sinhala",sans-serif}
+    body{background:var(--bg);color:var(--text);line-height:1.6;scroll-behavior:smooth}
+    header{
+      position:fixed;top:0;left:0;width:100%;background:rgba(11,12,16,.85);backdrop-filter:blur(8px);
+      display:flex;align-items:center;justify-content:space-between;padding:1rem 2rem;z-index:999;
+    }
+    header h1{font-size:1.5rem;color:var(--accent)}
+    nav a{color:var(--heading);margin-left:1.2rem;text-decoration:none;transition:.3s}
+    nav a:hover{color:var(--accent)}
+    section{max-width:1100px;margin:0 auto;padding:5rem 1.5rem 3rem}
+    .hero{text-align:center;padding:7rem 1rem 5rem}
+    .hero h2{font-size:2.8rem;color:var(--heading);margin-bottom:1rem;animation:fadeInUp 1s}
+    .hero p{font-size:1.2rem;max-width:600px;margin:0 auto 2rem;animation:fadeInUp 1s .3s both}
+    .btn{
+      display:inline-block;background:var(--accent);color:#000;padding:.75rem 1.8rem;
+      border-radius:30px;font-weight:600;text-decoration:none;transition:.3s;
+    }
+    .btn:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(102,252,241,.4)}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem}
+    .card{
+      background:var(--card);border-radius:16px;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.5);
+      transform:translateY(40px);opacity:0;transition:.5s;
+    }
+    .card.visible{transform:translateY(0);opacity:1}
+    .card img{width:100%;height:170px;object-fit:cover}
+    .card-content{padding:1.3rem}
+    .card h3{color:var(--heading);margin-bottom:.5rem}
+    .card p{font-size:.95rem;margin-bottom:1rem}
+    .card a{color:var(--accent);text-decoration:none;font-weight:600}
+    footer{text-align:center;padding:2rem 1rem;font-size:.9rem;color:var(--text)}
+    @keyframes fadeInUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+    @media(max-width:600px){
+      header{padding:1rem}
+      nav a{margin-left:.8rem;font-size:.9rem}
+      .hero h2{font-size:2.2rem}
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>විශ්වකෝෂය</h1>
+  <nav>
+    <a href="index.html">මුල් පිටුව</a>
+    <a href="about.html">අපි ගැන</a>
+    <a href="contact.html">සම්බන්ධ වන්න</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>අභිරහස් විශ්වය, විද්‍යාව සහ මිනිසා</h2>
+  <p>YouTube නාලිකාවේ නවතම දැනුම් වීඩියෝ සඳහා ලිපි කියවන්න.</p>
+  <a href="#articles" class="btn">ලිපි බලන්න</a>
+</section>
+
+<section id="articles">
+  <h2 style="text-align:center;margin-bottom:2.5rem;color:var(--heading);font-size:2rem">නවතම ලිපි</h2>
+  <div class="cards">
+    <article class="card">
+      <img src="https://source.unsplash.com/600x400/?space,galaxy" alt="ගැලැක්සි">
+      <div class="card-content">
+        <h3>අභිරහස් ගැලැක්සි මධ්‍යය</h3>
+        <p>සෑම ගැලැක්සියකම මධ්‍යයේ පවතින විශාල කළු රන්දු ගැන විශේෂ විමසුම.</p>
+        <a href="article.html">කියවන්න →</a>
+      </div>
+    </article>
+    <article class="card">
+      <img src="https://source.unsplash.com/600x400/?brain,neurons" alt="මොළය">
+      <div class="card-content">
+        <h3>මිනිස් මොළයේ අසීරු රහස්</h3>
+        <p>අපේ මතකය, සිහින, හැඟීම් ඇතිවන ආකාරය විද්‍යාත්මකව.</p>
+        <a href="article.html">කියවන්න →</a>
+      </div>
+    </article>
+    <article class="card">
+      <img src="https://source.unsplash.com/600x400/?mars,planet" alt="අඟහරු">
+      <div class="card-content">
+        <h3>අඟහරු මත ජීවිතය?</h3>
+        <p>අඟහරු ග්‍රහයේ ජලය, වායුගෝලය සහ ජීවය පිළිබඳ නවතම සෙවීම්.</p>
+        <a href="article.html">කියවන්න →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<footer>
+  © 2024 විශ්වකෝෂය | <a href="privacy.html" style="color:var(--accent)">පෞද්ගලිකත්ව ප්‍රතිපත්තිය</a>
+</footer>
+
+<script>
+  const cards=document.querySelectorAll('.card');
+  const io=new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting) e.target.classList.add('visible');
+    });
+  },{threshold:.25});
+  cards.forEach(c=>io.observe(c));
+</script>
+</body>
+</html>

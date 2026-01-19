@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8">
+  <title>පෞද්ගලිකත්ව ප්‍රතිපත්තිය - විශ්වකෝෂය</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="විශ්වකෝෂය වෙබ් අඩවියේ පෞද්ගලිකත්ව ප්‍රතිපත්තිය සහ දත්ත භාවිතය">
+  <style>
+    :root{
+      --bg:#0b0c10;
+      --card:#1f2833;
+      --accent:#66fcf1;
+      --text:#c5c6c7;
+      --heading:#ffffff;
+    }
+    *{box-sizing:border-box;margin:0;padding:0;font-family:"Noto Sans Sinhala",sans-serif}
+    body{background:var(--bg);color:var(--text);line-height:1.7}
+    header{
+      position:fixed;top:0;left:0;width:100%;background:rgba(11,12,16,.85);backdrop-filter:blur(8px);
+      display:flex;align-items:center;justify-content:space-between;padding:1rem 2rem;z-index:999;
+    }
+    header h1{font-size:1.5rem;color:var(--accent)}
+    nav a{color:var(--heading);margin-left:1.2rem;text-decoration:none;transition:.3s}
+    nav a:hover{color:var(--accent)}
+    main{max-width:800px;margin:0 auto;padding:6rem 1.5rem 3rem}
+    h1,h2,h3{color:var(--heading);margin:1.5rem 0 1rem}
+    p{margin-bottom:1rem;text-align:justify}
+    footer{text-align:center;padding:2rem 1rem;font-size:.9rem;color:var(--text)}
+    @media(max-width:600px){
+      header{padding:1rem}
+      nav a{margin-left:.8rem;font-size:.9rem}
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>විශ්වකෝෂය</h1>
+  <nav>
+    <a href="index.html">මුල් පිටුව</a>
+    <a href="about.html">අපි ගැන</a>
+    <a href="contact.html">සම්බන්ධ වන්න</a>
+  </nav>
+</header>
+
+<main>
+  <h1>පෞද්ගලිකත්ව ප්‍රතිපත්තිය</h1>
+  <p>අවසාන යාවත්කාලීන කිරීම: 2024 ජනවාරි 19</p>
+
+  <h2>ඔබේ දත්ත භාවිතය</h2>
+  <p>අපගේ වෙබ් අඩවිය භාවිතයේදී අපි ඔබගේ පුද්ගලික තොරතුරු රැස් නොකරමු. අපට comment හෝ contact form හරහා ඔබ自愿ව ලබා දෙන තොරතුරු පමණක් භාවිතා වේ. එම තොරතුරු තෙවන පාර්ශවයකට බෙදා නොදෙයි.</p>
+
+  <h2>කුකීස් (Cookies)</h2>
+  <p>අපගේ වෙබ් අඩවිය කුකීස් භාවිතා නොකරයි. ඔබගේ බ්‍රව්සිං අත්දැකීම සම්පූර්ණයෙන්ම රහසිගත වේ.</p>
+
+  <h2>තෙවන පාර්ශව සබැඳි</h2>
+  <p>අපගේ ලිපි තුළ YouTube වීඩියෝ ඇතුළත් වේ. ඒවා YouTube සේවා ප්‍රතිපත්තියට යටත් වේ. ඔබට අවශ්‍ය නම් Google පෞද්ගලිකත්ව ප්‍රතිපත්තිය කියවිය හැක.</p>
+
+  <h2>ඔබේ අයිතිය</h2>
+  <p>ඔබට ඕනෑම වේලාවක අපට ලබා දුන් තොරතුරු මකා දැමීමට හෝ යාවත්කාලීන කිරීමට අයිතිය ඇත. ඒ සඳහා අපට විද්‍යුත් තැපෑලක් යවන්න.</p>
+
+  <h2>සම්බන්ධ වන්න</h2>
+  <p>මෙම ප්‍රතිපත්තිය පිළිබඳ ඔබට ප්‍රශ්න තිබේ නම්, කරුණාකර <a href="contact.html" style="color:var(--accent)">මෙහි</a> අපට ලියන්න.</p>
+</main>
+
+<footer>
+  © 2024 විශ්වකෝෂය | <a href="privacy.html" style="color:var(--accent)">පෞද්ගලිකත්ව ප්‍රතිපත්තිය</a>
+</footer>
+</body>
+</html>
